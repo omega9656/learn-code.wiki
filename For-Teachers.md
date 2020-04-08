@@ -1,0 +1,1 @@
+Here are some resource articles if you're using this repository to teach Java and FTC programming.
