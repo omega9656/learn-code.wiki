@@ -1,3 +1,31 @@
+Do you want to learn Java and/or programming for FTC? You've come to the right place! In this repository you'll find source code and other resources to help you learn.
+
 # Quizzes
-Take these short quizzes to test your knowledge! After submitting, you can view your score, missed questions, and correct answers.
+Take these short quizzes to test your knowledge of each unit! After submitting, you can view your score, missed questions, and correct answers.
 1. [Unit 1](https://docs.google.com/forms/d/e/1FAIpQLSfkSQ05YI-tb9I6yapqMijTjv3h8z_vs87OpCmsw57laPi-4Q/viewform?usp=sf_link)
+
+# Downloads
+Before you start programming, make sure you have downloaded Java and have either an IDE or text editor to write code. (IDEs are preferred because testing code is easier.)
+
+## Java
+* [Java SE (Standard Edition) Downloads](https://www.oracle.com/java/technologies/javase-downloads.html)
+* [Java Installation Guide](https://docs.oracle.com/en/java/javase/14/install/overview-jdk-installation.html#GUID-8677A77F-231A-40F7-98B9-1FD0B48C346A)
+
+## Common IDEs (Integrated Development Environments) for Java
+* [Android Studio](https://developer.android.com/studio)*
+* [IntelliJ IDEA](https://www.jetbrains.com/idea/download/)
+* [Eclipse](https://www.eclipse.org/downloads/)
+
+## Common Text Editors
+* [Visual Studio Code](https://code.visualstudio.com/download)
+* [Sublime Text](https://www.sublimetext.com/3)
+
+*Android Studio is widely used by FTC teams.
+
+# Learn Online
+Here are some websites you can also use to learn Java or other programming languages.
+
+* [Codecademy](https://www.codecademy.com/) - Has an introductory Java course for free
+* [Code.org](https://code.org/) - Introduction to programming fundamentals; has block programming
+* [edX](https://www.edx.org/) - Tons of certificate-based online courses
+* [Coursera](https://www.coursera.org/) - Tons of certificate-based online courses
