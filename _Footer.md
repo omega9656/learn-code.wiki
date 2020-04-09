@@ -1,1 +1,1 @@
-This wiki is currently in progress.
+This wiki is currently in progress. Please excuse the mess!
