@@ -6,7 +6,7 @@ Code is divided by unit:
 3. Loops and 1D Arrays
 4. Methods and Multi-Dimensional Arrays
 5. Objects, Classes, Inheritance, and Polymorphism
-6. Exception Handling and Git
+6. Exception Handling, Enumerated Types, and Git
 7. [FTC Robot Controller](https://github.com/FIRST-Tech-Challenge/SkyStone)
 8. [Roadrunner](https://github.com/acmerobotics/road-runner)
 
