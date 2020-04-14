@@ -4,6 +4,7 @@ Do you want to learn Java and/or programming for FTC? You've come to the right p
 Take these short quizzes to test your knowledge of each unit! After submitting, you can view your score, missed questions, and correct answers.
 1. [Unit 1](https://docs.google.com/forms/d/e/1FAIpQLSfkSQ05YI-tb9I6yapqMijTjv3h8z_vs87OpCmsw57laPi-4Q/viewform?usp=sf_link)
 2. [Unit 2](https://docs.google.com/forms/d/e/1FAIpQLSdBDAeHlnDl6LZQQMsg8GQAhOhu0aXELp-9Bv-UXyTTd99nIg/viewform?usp=sf_link)
+3. [Unit 3](https://docs.google.com/forms/d/e/1FAIpQLSer5kFZwZe5kwINd1TyJC_84HGEX4CKB1nx4Rm7Ow4jOl1xEA/viewform?usp=sf_link)
 
 # Downloads
 Before you start programming, make sure you have downloaded Java and have either an IDE or text editor to write code. (IDEs are preferred because testing code is easier.)
