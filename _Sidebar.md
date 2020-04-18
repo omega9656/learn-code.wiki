@@ -1,5 +1,5 @@
-Having issues? Want to contact us? Send us a message!
-
-* [ftc9656omega@gmail.com](mailto:ftc9656omega@gmail.com)
-* [Facebook](https://www.facebook.com/evhsomega)
-* [Contact Form](https://omegarobotics.wordpress.com/contact/)
+1. [Home](https://github.com/FTC-9656-Omega-Robotics/HowToCode/wiki)
+2. [Organization](https://github.com/FTC-9656-Omega-Robotics/HowToCode/wiki/Organization)
+3. [Students](https://github.com/FTC-9656-Omega-Robotics/HowToCode/wiki/Students)
+4. [Teachers](https://github.com/FTC-9656-Omega-Robotics/HowToCode/wiki/Teachers)
+5. [Credits](https://github.com/FTC-9656-Omega-Robotics/HowToCode/wiki/Credits)
