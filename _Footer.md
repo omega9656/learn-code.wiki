@@ -1,1 +1,1 @@
-This wiki is currently in progress. Please excuse the mess!
+This wiki is now deprecated. Please use our [website](https://omega9656.github.io/learn-code) instead!
